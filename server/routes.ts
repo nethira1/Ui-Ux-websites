@@ -90,7 +90,7 @@ async function seedDatabase() {
         description: "Box of 6 giant, gooey, handmade chocolate chip cookies.",
         price: 1800,
         category: "cookie",
-        image: "https://images.unsplash.com/photo-1499636138143-bd630f5cf386",
+        image: "/images/cookies.jpg",
         isBestseller: true
       },
       {
