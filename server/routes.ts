@@ -72,9 +72,17 @@ async function seedDatabase() {
       {
         name: "Triple Chocolate Bliss",
         description: "Decadent layers of dark chocolate sponge with ganache filling.",
-        price: 4500, // $45.00
+        price: 4500,
         category: "cake",
         image: "https://images.unsplash.com/photo-1571115177098-24ec42ed204d",
+        isBestseller: true
+      },
+      {
+        name: "Oreo Dream Cake",
+        description: "Cookies and cream perfection with rich chocolate drip.",
+        price: 4800,
+        category: "cake",
+        image: "/images/oreo_cake.png",
         isBestseller: true
       },
       {
@@ -82,7 +90,7 @@ async function seedDatabase() {
         description: "Light vanilla sponge with fresh strawberries and whipped cream.",
         price: 4000,
         category: "cake",
-        image: "https://images.unsplash.com/photo-1565958011703-44f9829ba187",
+        image: "/images/strawberry_mousse.png",
         isBestseller: true
       },
       {
@@ -94,20 +102,52 @@ async function seedDatabase() {
         isBestseller: true
       },
       {
-        name: "Velvet Vanilla Bean Cupcakes",
-        description: "Soft vanilla cupcakes topped with buttercream swirls.",
-        price: 2400, // Box of 6
+        name: "Assorted Luxury Cookies",
+        description: "A beautiful selection of our finest handmade cookies.",
+        price: 3200,
+        category: "cookie",
+        image: "/images/assorted_cookies.png",
+        isBestseller: true
+      },
+      {
+        name: "Pistachio Rose Cake",
+        description: "Elegant pistachio sponge with a delicate rose water glaze.",
+        price: 5200,
         category: "cake",
-        image: "https://images.unsplash.com/photo-1519869325930-281384150729",
+        image: "/images/pistachio_cake.png",
         isBestseller: false
       },
       {
-        name: "Salted Caramel Macarons",
-        description: "Delicate french macarons with rich salted caramel filling.",
-        price: 3000, // Box of 12
-        category: "cookie",
-        image: "https://images.unsplash.com/photo-1569864358642-9d1684040f43",
+        name: "Blueberry Heart Petits Fours",
+        description: "Delicate heart-shaped cakes with a blueberry glaze.",
+        price: 2800,
+        category: "cake",
+        image: "/images/blue_strawberry_cake.png",
         isBestseller: false
+      },
+      {
+        name: "Cherry Blossom Slice",
+        description: "Sweet cherry and cream layers on a light sponge.",
+        price: 800,
+        category: "cake",
+        image: "/images/cherry_slice.png",
+        isBestseller: false
+      },
+      {
+        name: "Raspberry Almond Tart",
+        description: "Crispy pastry filled with almond cream and fresh raspberries.",
+        price: 3500,
+        category: "cake",
+        image: "/images/raspberry_tart.png",
+        isBestseller: false
+      },
+      {
+        name: "Handcrafted Macarons",
+        description: "Box of 12 delicate French macarons in assorted flavors.",
+        price: 3000,
+        category: "cookie",
+        image: "/images/macarons.png",
+        isBestseller: true
       }
     ]);
   }
